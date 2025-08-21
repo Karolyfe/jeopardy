@@ -1,0 +1,96 @@
+body {
+  font-family: 'Copse', serif;
+  background-color: #f4f4f4;
+  text-align: center;
+  padding: 20px;
+}
+
+#spinner {
+  font-size: 24px;
+  margin-bottom: 10px;
+}
+
+.hidden {
+  display: none;
+}
+
+/* Title Overlay */
+#title-overlay {
+  position: fixed;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+  background-color: #115ff4;
+  color: white;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  z-index: 9999;
+}
+
+#title-overlay h1 {
+  font-size: 60px;
+  font-weight: bold;
+  text-transform: uppercase;
+  margin-bottom: 30px;
+  animation: pop 0.8s ease forwards;
+}
+
+@keyframes pop {
+  0% { transform: scale(0); }
+  60% { transform: scale(1.2); }
+  100% { transform: scale(1); }
+}
+
+/* Buttons */
+#start-overlay, #restart-top {
+  padding: 15px 30px;
+  font-size: 20px;
+  font-weight: bold;
+  background-color: #115ff4;
+  color: white;
+  border: 2px solid #060ce9;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: all 0.3s;
+  margin: 10px;
+}
+
+#start-overlay:hover, #restart-top:hover {
+  background-color: #060ce9;
+  transform: scale(1.05);
+}
+
+/* Game Table */
+table {
+  margin: 20px auto 0 auto;
+  border-collapse: collapse;
+  width: 90%;
+}
+
+th, td {
+  border: 2px solid #115ff4;
+  padding: 20px;
+  width: 150px;
+  height: 100px;
+  font-size: 16px;
+  text-align: center;
+  vertical-align: middle;
+  cursor: pointer;
+  background-color: #115ff4;
+  color: white;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+th {
+  background-color: #060ce9;
+  cursor: default;
+}
+
+/* Revealed Clues */
+td.revealed {
+  background-color: #060945; /* darker blue */
+  color: #ffffff; /* white text for readability */
+}

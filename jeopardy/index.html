@@ -1,0 +1,36 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport"
+        content="width=device-width, initial-scale=1.0">
+  <title>Jeopardy</title>
+  <link href="https://fonts.googleapis.com/css?family=Copse&display=swap"
+        rel="stylesheet">
+  <link rel="stylesheet" href="jeopardy.css">
+</head>
+<body>
+
+<!-- Title Overlay -->
+<div id="title-overlay">
+  <h1>Jeopardy!</h1>
+  <button id="start-overlay">Start</button>
+</div>
+
+<div id="game">
+  <!-- Top Buttons -->
+  <div id="top-buttons">
+    <button id="restart-top">Restart</button>
+  </div>
+
+  <div id="spinner" class="hidden">Loading...</div>
+  <table id="jeopardy"></table>
+</div>
+
+<script src="https://unpkg.com/jquery"></script>
+<script src="https://unpkg.com/axios/dist/axios.js"></script>
+<script src="https://unpkg.com/lodash"></script>
+<script src="jeopardy.js"></script>
+
+</body>
+</html>
